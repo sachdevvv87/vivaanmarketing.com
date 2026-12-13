@@ -434,3 +434,16 @@
   .form-card > p { font-size: 15px; color: var(--body); margin: 0 0 20px; }
   @media (max-width: 620px) { .lead-form .field-row { grid-template-columns: 1fr; } .form-card { padding: 22px; } }
   [id] { scroll-margin-top: 96px; }
+
+  /* blog */
+  .post-meta { font-size: 14px; color: var(--body); margin: 0; }
+  .post { padding-top: 8px; }
+  .post h2 { font-size: clamp(24px, 3vw, 30px); font-weight: 780; letter-spacing: -0.02em; line-height: 1.2; color: var(--ink); margin: 46px 0 14px; }
+  .post h2:first-child { margin-top: 0; }
+  .post ol { margin: 0 0 20px; padding-left: 22px; }
+  .post ol li { font-size: 16px; color: var(--body); margin: 0 0 10px; padding-left: 4px; }
+  .post .table-wrap { margin: 8px 0 26px; }
+  .post .faq { margin: 4px 0 20px; }
+  .post-cta { background: var(--ground); border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; margin: 26px 0 30px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+  .post .post-cta p { margin: 0; color: var(--ink); font-weight: 650; font-size: 16.5px; max-width: 46ch; }
+  .post .post-cta a.btn { color: #fff; font-weight: 600; text-decoration: none; }

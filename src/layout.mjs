@@ -90,6 +90,7 @@ function nav(active) {
     sub +
     "</div></details>" +
     '<a href="/results/"' + cur("/results/") + ">Results</a>" +
+    '<a href="/blog/"' + cur("/blog/") + ">Blog</a>" +
     '<a href="/about/"' + cur("/about/") + ">About</a>" +
     '<a href="/free-ai-visibility-audit/"' + cur("/free-ai-visibility-audit/") + ">Free audit</a>" +
     '<a href="/contact/"' + cur("/contact/") + ">Contact</a>" +
@@ -121,6 +122,7 @@ function footer() {
     "<div><h4>Company</h4><ul>" +
     '<li><a href="/about/">About</a></li>' +
     '<li><a href="/results/">Results</a></li>' +
+    '<li><a href="/blog/">Blog</a></li>' +
     '<li><a href="/contact/">Contact</a></li>' +
     '<li><a href="' + LINKEDIN + '" rel="me noopener">LinkedIn</a></li>' +
     "</ul></div>" +

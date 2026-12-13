@@ -2,6 +2,7 @@ import {
   SITE, BRAND, AUDIT_URL, CALENDLY, FOUNDER_SITE, LINKEDIN, leadForm,
   render, pageHero, ctaPanel, secHead, faqBlock, faqSchema, icon, breadcrumbs,
 } from "./layout.mjs";
+import { blogPages } from "./blog.mjs";
 
 const HOME = { name: "Home", url: "/" };
 const SERVICES = { name: "Services", url: "/services/" };
@@ -1110,6 +1111,7 @@ export const pages = [
   results,
   about,
   contact,
+  ...blogPages,
   thanks,
   notFound,
 ];
