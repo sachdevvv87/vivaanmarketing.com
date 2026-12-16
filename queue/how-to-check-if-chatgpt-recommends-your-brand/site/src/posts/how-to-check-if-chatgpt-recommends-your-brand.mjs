@@ -1,7 +1,7 @@
 export default 
 
   {
-    publishAt: "2026-12-14T10:00:00+05:30",
+    publishAt: "2026-12-16T09:00:00+05:30",
     slug: "how-to-check-if-chatgpt-recommends-your-brand",
     title: "How to Check If ChatGPT Recommends Your SaaS Brand",
     h1: "How to Check if ChatGPT Recommends Your SaaS Brand: a 30-Minute Scored Test",
@@ -9,8 +9,8 @@ export default
       "A simple scored check that shows whether ChatGPT Perplexity and Google AI Overviews name your SaaS brand when buyers ask about your category",
     excerpt: "A 30 minute scored test you can run with no paid tools: 20 buyer prompts, three engines and one score you can track every month.",
     kicker: "AI search visibility",
-    datePublished: "2026-12-14",
-    dateLabel: "14 December 2026",
+    datePublished: "2026-12-16",
+    dateLabel: "16 December 2026",
     readMinutes: 8,
     image: "featured.png",
     imageAlt: "How to check if ChatGPT recommends your SaaS brand",
