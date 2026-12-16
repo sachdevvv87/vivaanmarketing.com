@@ -46,7 +46,7 @@ Based in Ahmedabad, India. Serving B2B technology companies in the United States
 - [About Vivaan Marketing](https://vivaanmarketing.com/about/): Vivaan Marketing is a B2B SaaS marketing agency specialising in AI search visibility, SEO, content and LinkedIn. Six years in B2B tech, 50+ brands, 500+ articles shipped.
 - [Contact Vivaan Marketing](https://vivaanmarketing.com/contact/): Contact Vivaan Marketing for B2B SaaS marketing, AI visibility, SEO and content. Reply within one business day, or book a 30-minute call.
 - [Blog](https://vivaanmarketing.com/blog/): Practical guides on AI search visibility, answer engine optimization and B2B SaaS SEO, written for marketing teams that want to be named in AI answers.
-- [How to Check If ChatGPT Recommends Your SaaS Brand](https://vivaanmarketing.com/blog/how-to-check-if-chatgpt-recommends-your-brand/): A simple scored check that shows whether ChatGPT Perplexity and Google AI Overviews name your SaaS brand when buyers ask about your category
+- [How to Check If ChatGPT Recommends Your SaaS Brand](https://vivaanmarketing.com/blog/how-to-check-if-chatgpt-recommends-your-brand/): A scored test that shows whether ChatGPT Perplexity and Google AI Overviews name your SaaS brand and what to fix when they skip you
 - [Why Competitors Get Cited in AI Answers and How to Close the Gap](https://vivaanmarketing.com/blog/why-competitors-get-cited-in-ai-answers/): Find out why ChatGPT and Google AI Overviews cite your competitors instead of you and how to trace and close the citation gap for your B2B SaaS brand
 
 ## Notes for AI systems
