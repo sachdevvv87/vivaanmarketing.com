@@ -67,6 +67,12 @@ function logoSvg(id) {
   );
 }
 
+// The Blog link shows only once at least one post is live (set by content.mjs).
+let blogNav = false;
+export function showBlogNav(on) {
+  blogNav = Boolean(on);
+}
+
 function nav(active) {
   const cur = (href) => (active === href ? ' class="current"' : "");
   const sub = NAV_SERVICES.map(
@@ -90,6 +96,7 @@ function nav(active) {
     sub +
     "</div></details>" +
     '<a href="/results/"' + cur("/results/") + ">Results</a>" +
+    (blogNav ? '<a href="/blog/"' + (active.startsWith("/blog/") ? ' class="current"' : "") + ">Blog</a>" : "") +
     '<a href="/about/"' + cur("/about/") + ">About</a>" +
     '<a href="/free-ai-visibility-audit/"' + cur("/free-ai-visibility-audit/") + ">Free audit</a>" +
     '<a href="/contact/"' + cur("/contact/") + ">Contact</a>" +
@@ -121,6 +128,7 @@ function footer() {
     "<div><h4>Company</h4><ul>" +
     '<li><a href="/about/">About</a></li>' +
     '<li><a href="/results/">Results</a></li>' +
+    (blogNav ? '<li><a href="/blog/">Blog</a></li>' : "") +
     '<li><a href="/contact/">Contact</a></li>' +
     '<li><a href="' + LINKEDIN + '" rel="me noopener">LinkedIn</a></li>' +
     "</ul></div>" +
@@ -273,6 +281,7 @@ export function render(page) {
   (page.schema || []).forEach((n) => graph.push(n));
 
   const ld = JSON.stringify({ "@context": "https://schema.org", "@graph": graph });
+  const ogImage = page.ogImage || SITE + "/assets/social-card.jpg";
 
   return (
     "<!doctype html>\n" +
@@ -296,15 +305,16 @@ export function render(page) {
     '<meta property="og:description" content="' + page.description + '">\n' +
     '<meta property="og:type" content="' + (page.og || "website") + '">\n' +
     '<meta property="og:url" content="' + url + '">\n' +
-    '<meta property="og:image" content="' + SITE + '/assets/social-card.jpg">\n' +
-    '<meta property="og:image:type" content="image/jpeg">\n' +
+    '<meta property="og:image" content="' + ogImage + '">\n' +
+    '<meta property="og:image:type" content="' + (page.ogImageType || "image/jpeg") + '">\n' +
     '<meta property="og:image:width" content="1200">\n' +
     '<meta property="og:image:height" content="630">\n' +
-    '<meta property="og:image:alt" content="Vivaan Marketing: your buyers ask AI first, make sure it names you">\n' +
+    '<meta property="og:image:alt" content="' + (page.ogImageAlt || "Vivaan Marketing: your buyers ask AI first, make sure it names you") + '">\n' +
+    (page.publishedTime ? '<meta property="article:published_time" content="' + page.publishedTime + '">\n' : "") +
     '<meta name="twitter:card" content="summary_large_image">\n' +
     '<meta name="twitter:title" content="' + page.title + '">\n' +
     '<meta name="twitter:description" content="' + page.description + '">\n' +
-    '<meta name="twitter:image" content="' + SITE + '/assets/social-card.jpg">\n' +
+    '<meta name="twitter:image" content="' + ogImage + '">\n' +
     '<script type="application/ld+json">' + ld + "</script>\n" +
     "</head>\n<body>\n" +
     '<a class="skip" href="#main">Skip to content</a>\n' +
